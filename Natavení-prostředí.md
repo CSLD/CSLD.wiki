@@ -17,5 +17,6 @@ JDBC URL databáze je pak:jdbc:postgresql://localhost/csld
 V případě, že Vám toto nastavení z nějakého důvodu nevyhovuje je možné předat parametry pro připojení k databázi přímo z příkazového řádku `mvn jetty:run -Ddb.url=URL -Ddb.username=Username -Ddb.password=Password`. V současnosti není možné z příkazové řádky předat parametry pro tomcat, což by dle specifikace mělo také být možné.
 
 ## Mailserver
-V současnosti není mailserver nastaven dobře.
-V budoucnu bude pro testovací účely bude použit SMTP server GreenMail, který je velmi vhodný právě pro testování java aplikací.
+V rámci testovacícho prostředí dochází pouze k ukládání e-mailu do souborů. Soubory jsou ve formátu EML (běžný poštovní klient si s ním poradí) a jsou ukládány do adresáře csld, který je v tmp adresáři Vašeho systému. Kromě toho je obsah i vypsána na standardní výstup.
+
+Pro automatické testy je pak bude použit GreenMail.
